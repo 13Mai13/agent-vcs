@@ -6,7 +6,9 @@ It's a fun project to understand in depth how git works, by trying to implement 
 
 ## Where we are
 
-Nothing works yet. There's a design: [PRD](docs/prd.md), [architecture](docs/architecture.md), [glossary](GLOSSARY.md) and [decisions](docs/adr/).
+> **Paused until January 2027** while I finish [ai-malware-analyst](https://github.com/13Mai13/ai-malware-analyst).
+
+Content-addressed blob storage works (store, check what's missing, survive a reopen). Nothing else yet. There's a design: [PRD](docs/prd.md), [architecture](docs/architecture.md), [glossary](GLOSSARY.md) and [decisions](docs/adr/).
 
 ## Where we want to be
 
